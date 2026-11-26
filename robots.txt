@@ -2,4 +2,8 @@ User-agent: *
 Allow: /
 Disallow: /_referencias/
 
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /_referencias/
+
 Sitemap: https://sidad.com.br/sitemap.xml
