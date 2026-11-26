@@ -1,1 +1,16 @@
 _referencias/
+
+# Repositório aninhado do SIDAD Duck (histórico Git próprio)
+/sidad-duck/
+
+# Arquivos locais de referência e assets não publicados
+/Atendente sorridente em cafeteria moderna.png
+/Barista sorridente no café moderno.png
+/Logotipo_Branco_em_Forma_de_Asa_em_3D-removebg-preview.png
+/package.json
+/assets/img/hero-atendente-*.avif
+/assets/img/hero-atendente-*.webp
+/assets/fonts/archivo-latin-var.woff2
+/assets/fonts/ibm-plex-sans-latin-var.woff2
+/assets/fonts/OFL-Archivo.txt
+/assets/fonts/OFL-IBMPlexSans.txt
