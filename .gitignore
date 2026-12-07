@@ -14,3 +14,8 @@ _referencias/
 /assets/fonts/ibm-plex-sans-latin-var.woff2
 /assets/fonts/OFL-Archivo.txt
 /assets/fonts/OFL-IBMPlexSans.txt
+
+# Documentos internos de seguranca/continuidade (NUNCA publicar no GitHub Pages)
+/SECURITY_AUDIT.md
+/CONTINUITY.md
+/ROTEIRO_TABLET.md
